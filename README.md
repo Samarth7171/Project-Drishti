@@ -4,6 +4,10 @@
 
 An ongoing project exploring camera-based object detection for UAV applications using YOLO.
 
+<p align="center"><img src="Drishti.jpg" width="560" alt="Physical quadcopter prototype on a workbench" /></p>
+
+*Prototype photograph; flight and autonomy performance are not established by this image.*
+
 ## Roadmap
 - [ ] Import and review existing detection scripts.
 - [ ] Document camera setup and model configuration.
